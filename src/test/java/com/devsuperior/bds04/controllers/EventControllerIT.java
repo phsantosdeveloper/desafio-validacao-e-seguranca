@@ -122,7 +122,6 @@ public class EventControllerIT {
 	@Test
 	public void insertShouldReturn422WhenAdminLoggedAndBlankName() throws Exception {
 
-
 		LocalDate nextMonth = LocalDate.now().plusMonths(1L);
 		
 		EventDTO dto = new EventDTO(null, "      ", nextMonth, "https://expoxp.com.br", 1L);
